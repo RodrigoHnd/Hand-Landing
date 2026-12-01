@@ -64,8 +64,8 @@ const Equipo = React.forwardRef((props, ref) => {
               — El equipo
             </div>
             <BrandHeadline
-              bold="Quienes cuidan"
-              light="tu obra."
+              bold="El equipo"
+              light="detrás de tu obra."
               color={BRAND.tinta}
               size="clamp(42px, 6vw, 78px)" />
           </div>
